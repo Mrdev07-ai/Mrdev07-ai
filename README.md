@@ -1,16 +1,33 @@
-## Hi there 👋
 
-<!--
-**Mrdev07-ai/Mrdev07-ai** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h1 align="center">Hi, I'm Ali 👋</h1>
 
-Here are some ideas to get you started:
+<h3 align="center">Aspiring Developer | Web Development | AI & Technology</h3>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 👨‍💻 About Me
+
+- 🌱 I'm currently learning Web Development
+- 🤖 Interested in Artificial Intelligence and Technology
+- 🚀 Building projects and improving my coding skills
+- 🎯 My goal is to become a professional developer
+
+### 📚 Current Focus
+
+- Learning programming fundamentals
+- Exploring Web Development
+- Discovering AI technologies
+- Building practical projects
+
+### 🎯 Goals
+
+- Create useful and innovative projects
+- Improve my programming skills
+- Build a professional portfolio
+- Contribute to open-source projects
+
+---
+
+<p align="center">
+  <b>Thanks for visiting my profile!</b>
+</p>
