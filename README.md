@@ -30,4 +30,14 @@
 
 <p align="center">
   <b>Thanks for visiting my profile!</b>
-</p>
+</p>                                                                                                 
+
+---
+
+### 💻 Technologies I'm Learning
+
+- 🌐 HTML
+- 🎨 CSS
+- ⚡ JavaScript
+- ⚛️ React
+
